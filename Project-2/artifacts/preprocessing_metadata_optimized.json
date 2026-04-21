@@ -1,0 +1,22 @@
+{
+    "feature_names": [
+        "Job_Satisfaction",
+        "Performance_Rating",
+        "Distance_From_Home",
+        "Years_At_Company",
+        "Work_Life_Balance",
+        "Employee_Role",
+        "Education_Level"
+    ],
+    "selected_features": [
+        "Job_Satisfaction",
+        "Performance_Rating",
+        "Distance_From_Home",
+        "Years_At_Company",
+        "Work_Life_Balance",
+        "Employee_Role",
+        "Education_Level"
+    ],
+    "feature_count": 7,
+    "optimization_note": "Using only top 7 most important features (77.7% of total importance)"
+}

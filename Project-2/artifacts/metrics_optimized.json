@@ -1,0 +1,30 @@
+{
+  "Logistic Regression": {
+    "Accuracy": 0.8815,
+    "Precision": 0.8923,
+    "Recall": 0.8657,
+    "F1 Score": 0.8788,
+    "AUC": 0.9585
+  },
+  "Decision Tree": {
+    "Accuracy": 0.8704,
+    "Precision": 0.9091,
+    "Recall": 0.8209,
+    "F1 Score": 0.8627,
+    "AUC": 0.9253
+  },
+  "Random Forest": {
+    "Accuracy": 0.9037,
+    "Precision": 0.9355,
+    "Recall": 0.8657,
+    "F1 Score": 0.8992,
+    "AUC": 0.9761
+  },
+  "Neural Network": {
+    "Accuracy": 0.8481,
+    "Precision": 0.7853,
+    "Recall": 0.9552,
+    "F1 Score": 0.862,
+    "AUC": 0.9439
+  }
+}
